@@ -147,32 +147,7 @@ or diagnostic capability.
 The exact dependencies and versions used for each experiment should be
 recorded in the repository.
 
-## Repository contents
-
-The repository contains the implementation and supporting research
-materials made available by the author. The structure below is a guide
-to the intended organisation; consult the actual files in the repository
-for the current implementation.
-
-``` text
-moyoai-shona-english-emotion-classification/
-├── README.md
-├── requirements.txt
-├── data/
-│   └── README.md
-├── notebooks/
-├── src/
-│   ├── preprocessing/
-│   ├── training/
-│   ├── evaluation/
-│   └── explainability/
-├── models/
-├── results/
-└── docs/
 ```
-
-Only retain entries in this tree that correspond to folders and files
-actually present in the repository.
 
 ## Getting started
 
@@ -235,13 +210,13 @@ available.
 
 ## Limitations and responsible use
 
-MoyoAI is an academic research project. It is not a clinically validated
+MoyoAI is an academic research project.It is not a clinically validated
 mental-health diagnostic system and must not be used as a substitute for
 professional assessment or care.
 
 Emotion is context-dependent and can be difficult to infer from short
-text. Performance may be affected by code-switching, dialectal
-variation, spelling differences, ambiguity, class imbalance and
+text. Performance may be affected by code-switching,dialectal
+variation,spelling differences,ambiguity, class imbalance and
 limitations in the available training data.
 
 A model prediction should not be treated as definitive evidence of an
@@ -269,16 +244,6 @@ Potential directions include:
 -   Studying responsible applications of language technology in
     community-support settings.
 
-## Citation
-
-If you use this work, please cite the archived research release once its
-Zenodo record and DOI are available.
-
-**Zenodo DOI:** Add the DOI for the published record here.
-
-A `CITATION.cff` file can also be added to the repository to provide
-GitHub's "Cite this repository" functionality.
-
 ## Author
 
 **Robert Chonge**\
@@ -299,10 +264,3 @@ MoyoAI grew out of academic research and practical experimentation into
 the application of machine learning and NLP to underrepresented language
 settings. The project is motivated by the need for language technologies
 that better reflect the linguistic realities of African communities.
-
-## License
-
-Add a license only after confirming that you have the right to license
-the code and that its terms are compatible with the datasets, model
-components and third-party materials used. Dataset and model licences
-may differ from the software licence.
